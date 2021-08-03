@@ -1,4 +1,8 @@
-Unicode Emoji輸入方案乃在原行列30的基礎上新增的emoji輸入方式，以便在缺乏emoji鍵盤的使用場景（例如Instragam direct message、網頁瀏覽器）更方便地輸入emoji。Emoji基本以雙層分類方式編碼，各Emoji主分類分佈於美式鍵盤大階`A-L`行上，第一層具體分類如下：
+RIME行列30 Unicode Emoji輸入方案乃在原行列30的基礎上新增的emoji輸入方式，以便在缺乏emoji鍵盤的使用場景（例如Instragam direct message、網頁瀏覽器）下更方便地輸入emoji。
+
+Emoji基本以雙層分類方式編碼，各Emoji主分類分佈於美式鍵盤大階`A-L`行上。
+
+第一層具體分類如下：
 
 - `A`: 表情符號 Smileys & Emotion
 - `S`: 人物及身體 People & Body
@@ -9,6 +13,8 @@ Unicode Emoji輸入方案乃在原行列30的基礎上新增的emoji輸入方式
 - `J`: 物件Objects
 - `K`: 圖標符號 Symbols
 - `L`: 旗織 Flags
+
+第二層分類請參考[官方文檔](https://unicode.org/emoji/charts/emoji-list.html)。
 
 ## 編碼（取碼）方式
 - Emoji按分類編成兩碼或三碼
