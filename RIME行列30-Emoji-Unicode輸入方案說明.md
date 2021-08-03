@@ -4,15 +4,15 @@ Emoji基本以雙層分類方式編碼，各Emoji主分類分佈於美式鍵盤�
 
 第一層具體分類如下：
 
-- `A`: 表情符號 Smileys & Emotion
-- `S`: 人物及身體 People & Body
-- `D`: 動物及自然界 Animals & Nature
-- `F`: 食物及飲料 Food & Drink
-- `G`: 旅行及地點 Travel & Places
-- `H`: 活動 Activities
-- `J`: 物件Objects
-- `K`: 圖標符號 Symbols
-- `L`: 旗織 Flags
+- `A`: 🙂 表情符號 Smileys & Emotion
+- `S`: 🧑 人物及身體 People & Body
+- `D`: 🐕 動物及自然界 Animals & Nature
+- `F`: 🍴 食物及飲料 Food & Drink
+- `G`: ✈ 旅行及地點 Travel & Places
+- `H`: ⚽ 活動 Activities
+- `J`: 💡 物件Objects
+- `K`: 🔣 圖標符號 Symbols
+- `L`: 🏴 旗織 Flags
 
 第二層分類請參考[官方文檔](https://unicode.org/emoji/charts/emoji-list.html)。
 
