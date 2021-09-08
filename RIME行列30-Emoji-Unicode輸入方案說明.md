@@ -39,3 +39,8 @@ Emoji基本以雙層分類方式編碼，各Emoji主分類分佈於美式鍵盤�
 - 🇹🇼 - LTW
 - 🇭🇰 - LHK
 - 🚩 - L
+
+## 截圖
+
+![](res/trime-emoji.jpg)
+
